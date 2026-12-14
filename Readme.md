@@ -1,5 +1,5 @@
 
-With 10 years of experience developing software in different languages and tools, my goal is to help build 
+With 10+ years of experience developing software in different languages and tools, my goal is to help build 
 a quality product be able to achieve your goals as quickly as possible.
 
 ## My stack: 
